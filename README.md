@@ -1,4 +1,4 @@
-## Spring Boot application to include various features
+## Spring Boot application to includign below features
 
 * Spring Boot : @ConfigurationProperties
 * Spring Boot : Json to Object (Jackson mapping)
